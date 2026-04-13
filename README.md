@@ -72,4 +72,4 @@ The dataset contains customer-level banking data including:
 
 ## 👥 Author
 
-- **Sanju Shah** — [@shahsanju](https://github.com/shahsanju)
+- **Sanjana Shah** — [@shahsanju](https://github.com/shahsanju)
